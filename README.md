@@ -215,9 +215,13 @@ curl http://localhost:8080/health
 curl http://localhost:8080/build-info.json
 ```
 
+## Related projects
+
+- [OpsProbe](https://github.com/studiokreator/opsprobe) - a self-hosted HTTP diagnostics tool that applies the same deployment ideas in a larger application: session authentication, CSRF protection, Prometheus metrics, strict security headers and a multi-architecture GHCR image.
+
 ## Author
 
-Created by **Grzegorz Karpiak** - [karpiak.eu](https://karpiak.eu/) · [GitHub](https://github.com/grzegorz-karpiak) · [grzegorz@karpiak.pl](mailto:grzegorz@karpiak.pl)
+Created by **Grzegorz Karpiak** - [karpiak.eu](https://karpiak.eu/) · [GitHub](https://github.com/grzegorz-karpiak) · [grzegorz@karpiak.pl](mailto:grzegorz@karpiak.pl). Also maintains OpsProbe under [Kreator](https://studiokreator.com/).
 
 ## License
 
